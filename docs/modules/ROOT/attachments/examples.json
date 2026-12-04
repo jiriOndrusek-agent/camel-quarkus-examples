@@ -5,6 +5,11 @@
     "link": "https://github.com/apache/camel-quarkus-examples/tree/main/a2a-openai"
   },
   {
+    "title": "AI Tool Support Desk with LangChain4j and MCP",
+    "description": "Shows how to serve Camel routes as AI tools to a LangChain4j agent and, over MCP, to the AI assistant of the support staff",
+    "link": "https://github.com/apache/camel-quarkus-examples/tree/main/ai-tool-support-desk"
+  },
+  {
     "title": "AMQP",
     "description": "Shows how to produce and consume messages to an ActiveMQ Artemis broker using AMQP.",
     "link": "https://github.com/apache/camel-quarkus-examples/tree/main/amqp"
@@ -148,6 +153,11 @@
     "title": "Saga and LRA",
     "description": "Shows how to use saga and lra",
     "link": "https://github.com/apache/camel-quarkus-examples/tree/main/saga"
+  },
+  {
+    "title": "Secure Partner Gateway",
+    "description": "Shows how to secure and audit an HTTP API: OIDC authentication, RBAC, tenant isolation, idempotency and a tamper-evident audit trail",
+    "link": "https://github.com/apache/camel-quarkus-examples/tree/main/secure-partner-gateway"
   },
   {
     "title": "Send and receive messages from Redis",
