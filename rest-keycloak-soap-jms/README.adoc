@@ -229,7 +229,7 @@ You can start a Keycloak instance easily via Docker:
 ----
 docker run --name keycloak_amq_demo -p 8082:8080 \
         -e KEYCLOAK_ADMIN=admin -e KEYCLOAK_ADMIN_PASSWORD=admin \
-        quay.io/keycloak/keycloak:26.6.1 \
+        quay.io/keycloak/keycloak:26.8.2 \
         start-dev
 ----
 
@@ -291,6 +291,8 @@ java -jar target/quarkus-app/quarkus-run.jar
 Now you can go to the <<playground>> section (with the assumption that `KEYCLOAK_URL=http://localhost:8082` and `APP_URL=http://localhost:8081`) and try it yourself.
 
 == Native mode
+
+WARNING: Native mode is temporarily unsupported for this example. See https://github.com/apache/camel-quarkus/issues/9528.
 
 IMPORTANT: Native mode requires having GraalVM and other tools installed. Please check the Prerequisites section
 of https://camel.apache.org/camel-quarkus/latest/first-steps.html#_prerequisites[Camel Quarkus User guide].
@@ -357,7 +359,7 @@ spec:
     spec:
       containers:
       - name: keycloak
-        image: quay.io/keycloak/keycloak:26.6.1
+        image: quay.io/keycloak/keycloak:26.8.2
         args: ["start-dev"]
         env:
         - name: KEYCLOAK_ADMIN
